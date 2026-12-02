@@ -1,0 +1,6 @@
+requests
+pycryptodome
+pywin32
+nuitka
+ordered-set
+zstandard
